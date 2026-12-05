@@ -35,6 +35,7 @@ public class ApplicationData {
     // MARK: - Singleton
 
     public static let shared = ApplicationData()
+
     private init() {}
 
     // MARK: - Title
@@ -78,5 +79,4 @@ public class ApplicationData {
         "granola", "juice", "lemonade", "lettuce", "milk", "oatmeal", "potato",
         "tomato", "yogurt",
     ]
-
 }

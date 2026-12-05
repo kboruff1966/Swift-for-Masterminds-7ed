@@ -12,7 +12,7 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        SwiftUI_9_16_View()
+        SwiftIntel_2_3_View()
     }
 }
 
