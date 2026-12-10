@@ -12,7 +12,7 @@ import SwiftUI
 // Listing 2-3: Creating a chat box
 struct SwiftIntel_2_3_View: View {
 
-    @State private var appData = LanguageModelData.shared
+    @State private var appData = LanguageModelData()
     @State private var position = ScrollPosition(idType: String.self)
 
     var body: some View {

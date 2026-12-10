@@ -53,6 +53,9 @@ public final class MapData {
     public var lookScene: MKLookAroundScene?
     public var route: MKRoute?
 
+    public var lastLocation = CLLocation()
+    public var isAuthorized: Bool = false
+
     // MARK: - Search
 
     public var listLocations: [MKMapItem] = []
@@ -83,6 +86,56 @@ public final class MapData {
             minimumDistance: minimumDistance,
             maximumDistance: maximumDistance
         )
+    }
+
+    public func requestAuthorization() {
+        Task {
+            do {
+                let updates = CLLocationUpdate.liveUpdates()
+                for try await update in updates {
+                    if let loc = update.location {
+                        lastLocation = loc
+                        if !isAuthorized {
+                            let coordinates = CLLocationCoordinate2D(
+                                latitude: loc.coordinate.latitude,
+                                longitude: loc.coordinate.longitude
+                            )
+                            let region = MKCoordinateRegion(
+                                center: coordinates,
+                                latitudinalMeters: 1000,
+                                longitudinalMeters: 1000
+                            )
+                            cameraPos = MapCameraPosition.region(region)
+                            isAuthorized = true
+                        }
+                    } else {
+                        checkErrors(update: update)
+                    }
+                }
+            } catch {
+                print("Error: \(error)")
+            }
+        }
+
+        func checkErrors(update: CLLocationUpdate) {
+            
+            if update.authorizationDeniedGlobally {
+                print("Error: Authorization denied globally")
+                isAuthorized = false
+            } else if update.authorizationDenied {
+                print("Error: Authorization denied")
+                isAuthorized = false
+            } else if update.authorizationRestricted {
+                print("Error: Authorization restricted")
+                isAuthorized = false
+            } else if update.accuracyLimited {
+                print("Error: Accuracy limited")
+                isAuthorized = false
+            } else if update.insufficientlyInUse {
+                print("Error: Insufficientrly in use")
+                isAuthorized = false
+            }
+        }
     }
 
     public func findPlaces(search: String = "Pizza") async {
@@ -120,33 +173,72 @@ public final class MapData {
     }
 
     public func calculateRoute() {
-        
+
         cameraPos = .automatic
 
         let coordOrigin = CLLocation(
             latitude: 40.7637825011971,
             longitude: -73.9731328627541
         )
-        
+
         let origin = MKMapItem(location: coordOrigin, address: nil)
-        
+
         let coordDestination = CLLocation(
             latitude: 40.7523809365088,
             longitude: -73.9778321046893
         )
-        
+
         let destination = MKMapItem(location: coordDestination, address: nil)
 
         let request = MKDirections.Request()
         request.source = origin
         request.destination = destination
         request.requestsAlternateRoutes = false
-        
+
         Task {
             let directions = MKDirections(request: request)
             if let results = try? await directions.calculate() {
                 let routes = results.routes
                 route = routes.first!
+            }
+        }
+    }
+
+    public func findLocation(location: CLLocation) async -> String {
+
+        if let request = MKReverseGeocodingRequest(location: location) {
+
+            let mapitems = try? await request.mapItems
+            if let address = mapitems?.first?.address {
+                return address.fullAddress
+            }
+        }
+
+        return "Address not found"
+    }
+
+    public func findLocation(address: String) async {
+
+        if let request = MKGeocodingRequest(addressString: address) {
+            do {
+                let mapitems = try await request.mapItems
+                if let mapitem = mapitems.first {
+
+                    let coordinates = CLLocationCoordinate2D(
+                        latitude: mapitem.location.coordinate.latitude,
+                        longitude: mapitem.location.coordinate.longitude
+                    )
+
+                    let region = MKCoordinateRegion(
+                        center: coordinates,
+                        latitudinalMeters: 1000,
+                        longitudinalMeters: 1000
+                    )
+
+                    cameraPos = MapCameraPosition.region(region)
+                }
+            } catch {
+                print("Address not found \(error)")
             }
         }
     }

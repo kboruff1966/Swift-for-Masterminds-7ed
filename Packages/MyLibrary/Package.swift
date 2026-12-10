@@ -6,9 +6,9 @@ import PackageDescription
 let package = Package(
     name: "MyLibrary",
     platforms: [
-        .iOS(.v26),
-        .macOS(.v26),
-        .visionOS(.v26),
+        .iOS(.v27),
+        .macOS(.v27),
+        .visionOS(.v27),
     ],
     products: [
         // Products define the executables and libraries a package produces, making them visible to other packages.

@@ -49,6 +49,10 @@
             ReferencedContainer = "container:Swift for Masterminds 7ed.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
+      <LocationScenarioReference
+         identifier = "../../Swift for Masterminds 7ed/SwiftUI/Chapter 10 - MapKit/Home.gpx"
+         referenceType = "0">
+      </LocationScenarioReference>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"
