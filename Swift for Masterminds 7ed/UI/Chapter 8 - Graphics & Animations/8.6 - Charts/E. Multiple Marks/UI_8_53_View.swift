@@ -1,0 +1,40 @@
+//
+//  UI_8_53_View.swift
+//  Swift for Masterminds 7ed
+//
+//  Created by Keith Boruff on 11/21/26.
+//
+
+import Charts
+import ProductSales
+import SwiftUI
+
+// Listing 8-53: Defining the positions of the bars
+struct UI_8_53_View: View {
+
+    @State private var appData = SalesData()
+
+    var body: some View {
+        VStack {
+            Chart {
+                ForEach(appData.sales) { product in
+                    ForEach(product.sales) { sale in
+                        BarMark(
+                            x: .value("Date", sale.date, unit: .day),
+                            y: .value("Sales", sale.amount)
+                        )
+                    }
+                    .foregroundStyle(by: .value("Products", product.name))
+                    .position(by: .value("Product", product.name))
+                }
+            }
+            .frame(height: 300).padding()
+            Spacer()
+        }
+    }
+
+}
+
+#Preview {
+    UI_8_53_View()
+}

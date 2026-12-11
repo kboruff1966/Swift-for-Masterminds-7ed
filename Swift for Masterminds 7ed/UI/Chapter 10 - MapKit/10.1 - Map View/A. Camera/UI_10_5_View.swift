@@ -1,0 +1,25 @@
+//
+//  UI_10_5_View.swift
+//  Swift for Masterminds 7ed
+//
+//  Created by Keith Boruff on 12/1/26.
+//
+
+import MapKit
+import Maps
+import SwiftUI
+
+// Listing 10-5: Zooming in on a region of the map
+struct UI_10_5_View: View {
+
+    @State private var mapData = MapData(coordinates: MapData.home)
+
+    var body: some View {
+        Map(position: $mapData.cameraPos)
+    }
+}
+
+#Preview {
+    UI_10_5_View()
+
+}

@@ -1,5 +1,4 @@
 //
-//  SwiftUI_4_44a.swift
 //  Swift for Masterminds 7ed
 //
 //  Created by Keith Boruff on 10/10/26.

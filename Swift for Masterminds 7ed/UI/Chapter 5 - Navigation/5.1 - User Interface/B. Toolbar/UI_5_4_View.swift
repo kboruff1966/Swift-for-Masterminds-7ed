@@ -1,0 +1,55 @@
+//
+//  UI_5_4_View.swift
+//  Swift for Masterminds 7ed
+//
+//  Created by Keith Boruff on 10/17/26.
+//
+
+import BookData1
+import SwiftUI
+
+/// Listing 5-4: Adding multiple buttons to a toolbar
+struct UI_5_4_View: View {
+
+    @Environment(BookData.self) private var appData
+
+    var body: some View {
+        NavigationStack {
+            List(appData.books) { book in
+                BookView(book: book)
+            }
+            .navigationTitle(Text("Books"))
+            .toolbar {
+
+                ToolbarItem(placement: .automatic) {
+                    Button(
+                        "Save",
+                        systemImage: "square.and.arrow.up",
+                        action: {
+                            print("Share")
+                        }
+                    )
+                }
+
+                ToolbarSpacer(.fixed, placement: .automatic)
+
+                ToolbarItem(placement: .automatic) {
+                    Button(
+                        "Send",
+                        systemImage: "envelope",
+                        action: {
+                            print("Send Message")
+                        }
+                    )
+                }
+            }
+
+        }
+    }
+
+}
+
+#Preview {
+    UI_5_4_View()
+        .environment(BookData.shared)
+}

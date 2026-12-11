@@ -1,0 +1,59 @@
+//
+//  UI_3_24_View.swift
+//  Swift for Masterminds 7ed
+//
+//  Created by Keith Boruff on 9/28/26.
+//
+
+import SwiftUI
+
+enum FocusName: Hashable {
+    case name
+    case surname
+}
+
+struct UI_3_24_View: View {
+
+    @FocusState var focusName: FocusName?
+
+    @State private var title: String = "Default Name"
+    @State private var nameInput: String = ""
+    @State private var surnameInput: String = ""
+
+    var body: some View {
+        VStack(spacing: 10) {
+
+            Text(title)
+                .lineLimit(1)
+                .padding()
+                .background(Color.yellow)
+
+            TextField("Insert Name", text: $nameInput)
+                .textFieldStyle(.roundedBorder)
+                .padding(4)
+                .background(focusName == .name ? Color.blue : .white)
+                .focused($focusName, equals: .name)
+
+            TextField("Insert Surname", text: $surnameInput)
+                .textFieldStyle(.roundedBorder)
+                .padding(4)
+                .background(focusName == .surname ? Color.blue : .white)
+                .focused($focusName, equals: .surname)
+
+            HStack {
+                Spacer()
+                Button("Save") {
+                    title = nameInput + " " + surnameInput
+                    focusName = nil
+                }
+            }
+
+            Spacer()
+        }
+        .padding()
+    }
+}
+
+#Preview {
+    UI_3_24_View()
+}
