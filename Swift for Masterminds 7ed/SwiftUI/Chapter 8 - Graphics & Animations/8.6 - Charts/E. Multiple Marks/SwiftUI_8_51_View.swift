@@ -6,13 +6,13 @@
 //
 
 import Charts
-import MyLibrary
+import ProductSales
 import SwiftUI
 
 // Listing 8-51: Visualizing two series of values
 struct SwiftUI_8_51_View: View {
 
-    @State private var appData = SalesData.shared
+    @State private var appData = SalesData()
 
     var body: some View {
 

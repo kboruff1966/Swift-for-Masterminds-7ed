@@ -1,6 +1,6 @@
 //
 //  File.swift
-//  MyLibrary
+//  ProductSales
 //
 //  Created by Keith Boruff on 11/21/26.
 //
@@ -28,9 +28,8 @@ public struct Products: Identifiable {
 @Observable public class SalesData {
     
     public var sales: [Products]
-    public static let shared: SalesData = SalesData()
     
-    private init() {
+    public init() {
         
         let salesBagels = [
             Sales(date: Date(timeInterval: -86400 * 7, since: Date()), amount: 10),

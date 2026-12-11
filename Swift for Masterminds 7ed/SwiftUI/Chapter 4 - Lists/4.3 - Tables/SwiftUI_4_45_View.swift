@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-45: Defining the rows manually
 struct SwiftUI_4_45_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
 
     var body: some View {
 

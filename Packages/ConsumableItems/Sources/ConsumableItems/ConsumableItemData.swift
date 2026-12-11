@@ -151,9 +151,5 @@ public class ConsumableItemData {
         ),
     ]
 
-    public static let shared: ConsumableItemData = ConsumableItemData()
-
-    private init() {
-
-    }
+    public init() {}
 }

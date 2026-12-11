@@ -13,7 +13,7 @@ import SwiftUI
 // Listing 8-41: Visualizing data with a bar chart
 struct SwiftUI_8_41_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
 
     var body: some View {
         VStack {

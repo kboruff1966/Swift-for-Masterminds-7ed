@@ -14,6 +14,7 @@
 		FAF22874309C905500D9252C /* NHL in Frameworks */ = {isa = PBXBuildFile; productRef = FAF22873309C905500D9252C /* NHL */; };
 		FAFAAAC730A2525200160457 /* MyLibrary in Frameworks */ = {isa = PBXBuildFile; productRef = FAFAAAC630A2525200160457 /* MyLibrary */; };
 		FACE17E030B0000000000005 /* Maps in Frameworks */ = {isa = PBXBuildFile; productRef = FACE17E030B0000000000006 /* Maps */; };
+		FACE17E030B0000000000008 /* ProductSales in Frameworks */ = {isa = PBXBuildFile; productRef = FACE17E030B0000000000009 /* ProductSales */; };
 		FACE17E030B0000000000002 /* ConsumableItems in Frameworks */ = {isa = PBXBuildFile; productRef = FACE17E030B0000000000003 /* ConsumableItems */; };
 /* End PBXBuildFile section */
 
@@ -27,6 +28,7 @@
 		FAF22872309C905500D9252C /* NHL */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = NHL; path = Packages/NHL; sourceTree = SOURCE_ROOT; };
 		FAFAAAC530A2525200160457 /* MyLibrary */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = MyLibrary; path = Packages/MyLibrary; sourceTree = SOURCE_ROOT; };
 		FACE17E030B0000000000004 /* Maps */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = Maps; path = Packages/Maps; sourceTree = SOURCE_ROOT; };
+		FACE17E030B0000000000007 /* ProductSales */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = ProductSales; path = Packages/ProductSales; sourceTree = SOURCE_ROOT; };
 		FACE17E030B0000000000001 /* ConsumableItems */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = ConsumableItems; path = Packages/ConsumableItems; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
@@ -63,6 +65,7 @@
 				FA23482930A1E6E3001311FE /* BookData_Chap7 in Frameworks */,
 				FAFAAAC730A2525200160457 /* MyLibrary in Frameworks */,
 				FACE17E030B0000000000005 /* Maps in Frameworks */,
+				FACE17E030B0000000000008 /* ProductSales in Frameworks */,
 				FACE17E030B0000000000002 /* ConsumableItems in Frameworks */,
 			);
 		};
@@ -79,6 +82,7 @@
 				FAF22872309C905500D9252C /* NHL */,
 				FAFAAAC530A2525200160457 /* MyLibrary */,
 				FACE17E030B0000000000004 /* Maps */,
+				FACE17E030B0000000000007 /* ProductSales */,
 				FACE17E030B0000000000001 /* ConsumableItems */,
 				FA38EA25305A8F0E00D32B4E /* Products */,
 				FA38EA26305A8F0E00D32B4E /* Swift for Masterminds 7ed */,
@@ -119,6 +123,7 @@
 				FA23482830A1E6E3001311FE /* BookData_Chap7 */,
 				FAFAAAC630A2525200160457 /* MyLibrary */,
 				FACE17E030B0000000000006 /* Maps */,
+				FACE17E030B0000000000009 /* ProductSales */,
 				FACE17E030B0000000000003 /* ConsumableItems */,
 			);
 			productName = "Swift for Masterminds 7ed";
@@ -443,6 +448,10 @@
 		FACE17E030B0000000000006 /* Maps */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = Maps;
+		};
+		FACE17E030B0000000000009 /* ProductSales */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ProductSales;
 		};
 		FACE17E030B0000000000003 /* ConsumableItems */ = {
 			isa = XCSwiftPackageProductDependency;

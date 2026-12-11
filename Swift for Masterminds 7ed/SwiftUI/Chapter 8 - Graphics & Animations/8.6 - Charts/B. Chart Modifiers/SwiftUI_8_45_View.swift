@@ -13,7 +13,7 @@ import SwiftUI
 // Listing 8-45: Representing the values with different types of marks
 struct SwiftUI_8_45_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
 
     var body: some View {
         

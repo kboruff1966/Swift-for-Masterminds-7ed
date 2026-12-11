@@ -6,13 +6,13 @@
 //
 
 import Charts
-import MyLibrary
+import ProductSales
 import SwiftUI
 
 // Listing 8-53: Defining the positions of the bars
 struct SwiftUI_8_53_View: View {
 
-    @State private var appData = SalesData.shared
+    @State private var appData = SalesData()
 
     var body: some View {
         VStack {

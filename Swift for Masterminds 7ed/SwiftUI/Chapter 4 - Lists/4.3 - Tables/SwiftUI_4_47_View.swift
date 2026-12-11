@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-47: Sorting only the calories
 struct SwiftUI_4_47_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var sort = [KeyPathComparator(\ConsumableItem.name)]
 
     var body: some View {

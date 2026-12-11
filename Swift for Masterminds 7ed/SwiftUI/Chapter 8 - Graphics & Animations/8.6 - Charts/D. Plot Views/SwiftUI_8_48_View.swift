@@ -26,7 +26,7 @@ enum PlotType: String, CaseIterable, Identifiable {
 // Listing 8-48: Visualizing large datasets with a point plot
 struct SwiftUI_8_48_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var plotType: PlotType = .point
 
     var body: some View {

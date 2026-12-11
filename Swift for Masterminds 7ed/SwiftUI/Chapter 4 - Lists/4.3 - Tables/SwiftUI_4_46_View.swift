@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-46: Sorting the values by column
 struct SwiftUI_4_46_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var sort: [KeyPathComparator<ConsumableItem>] = []
 
     var body: some View {

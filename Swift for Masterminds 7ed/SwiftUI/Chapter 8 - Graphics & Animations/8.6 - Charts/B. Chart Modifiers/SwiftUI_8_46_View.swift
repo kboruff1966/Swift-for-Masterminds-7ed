@@ -13,7 +13,7 @@ import SwiftUI
 // Listing 8-46: Drawing a line in the plot area
 struct SwiftUI_8_46_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
 
     var body: some View {
         VStack {

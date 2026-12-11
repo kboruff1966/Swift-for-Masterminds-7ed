@@ -13,7 +13,7 @@ import SwiftUI
 // Listing 8-44: Assigning different styles based on a value
 struct SwiftUI_8_44_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
 
     var body: some View {
         VStack {

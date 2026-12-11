@@ -9,7 +9,7 @@ import Testing
 @MainActor
 struct ConsumableItemDataTests {
 
-    let items = ConsumableItemData.shared.listOfItems
+    let items = ConsumableItemData().listOfItems
 
     @Test func initializerStoresValues() {
         let item = ConsumableItem(name: "Tea", category: .beverages, calories: 1, included: true)

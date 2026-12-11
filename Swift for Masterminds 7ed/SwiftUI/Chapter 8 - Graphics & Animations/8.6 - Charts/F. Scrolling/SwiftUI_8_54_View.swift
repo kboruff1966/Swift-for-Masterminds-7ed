@@ -6,13 +6,13 @@
 //
 
 import Charts
-import MyLibrary
+import ProductSales
 import SwiftUI
 
 // Listing 8-54: Scrolling the chart
 struct SwiftUI_8_54_View: View {
 
-    @State private var appData = SalesData.shared
+    @State private var appData = SalesData()
 
     var body: some View {
         VStack {

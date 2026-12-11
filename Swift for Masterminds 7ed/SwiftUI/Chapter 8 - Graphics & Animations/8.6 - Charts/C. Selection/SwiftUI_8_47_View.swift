@@ -13,7 +13,7 @@ import SwiftUI
 // Listing 8-47: Selecting a value
 struct SwiftUI_8_47_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var selectedFood: String? = nil
 
     var body: some View {

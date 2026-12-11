@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-48: Allowing the user to select items in a table
 struct SwiftUI_4_48_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var selectedItems: Set<ConsumableItem.ID> = []
 
     var body: some View {

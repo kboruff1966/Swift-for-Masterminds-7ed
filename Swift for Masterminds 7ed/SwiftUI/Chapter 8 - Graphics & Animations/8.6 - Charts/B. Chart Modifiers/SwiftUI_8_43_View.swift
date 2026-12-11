@@ -13,7 +13,7 @@ import SwiftUI
 // Listing 8-43: Defining a custom scale for the y axis
 struct SwiftUI_8_43_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
 
     var body: some View {
         VStack {

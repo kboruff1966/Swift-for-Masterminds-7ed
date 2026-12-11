@@ -26,7 +26,7 @@ enum MarkType: String, CaseIterable, Identifiable {
 // Listing 8-42: Visualizing data with a line chart
 struct SwiftUI_8_42_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var markType: MarkType = .line
 
     var body: some View {

@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-49: Using a context menu to process a row
 struct SwiftUI_4_49_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var selectedItems: Set<ConsumableItem.ID> = []
 
     var body: some View {

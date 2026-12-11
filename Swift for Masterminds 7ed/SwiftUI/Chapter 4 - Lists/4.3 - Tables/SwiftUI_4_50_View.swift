@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-50: Defining the content of a column with a Toggle view
 struct SwiftUI_4_50_View: View {
 
-    @State private var appData = ConsumableItemData.shared
+    @State private var appData = ConsumableItemData()
     @State private var sort = [KeyPathComparator(\ConsumableItem.name)]
 
     var body: some View {

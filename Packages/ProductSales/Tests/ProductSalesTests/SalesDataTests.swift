@@ -1,16 +1,16 @@
 //
 //  SalesDataTests.swift
-//  MyLibrary
+//  ProductSales
 //
 
 import Foundation
 import Testing
-@testable import MyLibrary
+@testable import ProductSales
 
 @MainActor
 struct SalesDataTests {
 
-    let products = SalesData.shared.sales
+    let products = SalesData().sales
 
     @Test func containsBagelsAndBrownies() {
         #expect(products.map(\.name) == ["Bagels", "Brownies"])

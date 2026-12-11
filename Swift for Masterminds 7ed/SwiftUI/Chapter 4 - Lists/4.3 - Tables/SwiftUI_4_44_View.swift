@@ -12,7 +12,7 @@ import MyLibrary
 /// Listing 4-44: Creating a table with multiple columns
 struct SwiftUI_4_44_View: View {
 
-    @State private var consumableItemData = ConsumableItemData.shared
+    @State private var consumableItemData = ConsumableItemData()
 
     var body: some View {
         Table(consumableItemData.listOfItems) {
