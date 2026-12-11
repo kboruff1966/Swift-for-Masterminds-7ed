@@ -26,6 +26,12 @@ let package = Package(
                 .enableUpcomingFeature("ApproachableConcurrency"),
             ],
         ),
-
+        .testTarget(
+            name: "MyLibraryTests",
+            dependencies: ["MyLibrary"],
+            swiftSettings: [
+                .enableUpcomingFeature("ApproachableConcurrency"),
+            ],
+        ),
     ]
 )

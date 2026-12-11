@@ -6,6 +6,7 @@
 //
 
 import Charts
+import ConsumableItems
 import MyLibrary
 import SwiftUI
 

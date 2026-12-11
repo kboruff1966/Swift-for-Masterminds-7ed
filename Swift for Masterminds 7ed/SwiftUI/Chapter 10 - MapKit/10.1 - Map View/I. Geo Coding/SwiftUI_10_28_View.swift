@@ -6,7 +6,7 @@
 //
 
 import MapKit
-import MyLibrary
+import Maps
 import SwiftUI
 
 // Listing 10-28: Allowing the user to select a location to find an address

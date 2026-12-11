@@ -6,7 +6,7 @@
 //
 
 import MapKit
-import MyLibrary
+import Maps
 import SwiftUI
 
 // Listing 10-10: Adding markers to the map

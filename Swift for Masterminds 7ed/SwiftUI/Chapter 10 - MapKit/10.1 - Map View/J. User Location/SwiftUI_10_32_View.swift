@@ -6,7 +6,7 @@
 //
 
 import MapKit
-import MyLibrary
+import Maps
 import SwiftUI
 
 // Listing 10-32: Requesting authorization and showing the user's location

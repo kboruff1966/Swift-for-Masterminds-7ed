@@ -1,6 +1,6 @@
 //
 //  ConsumableItemData.swift
-//  Swift for Masterminds 7ed
+//  ConsumableItems
 //
 //  Created by Keith Boruff on 10/9/26.
 //

@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import ConsumableItems
 import MyLibrary
 
 /// Listing 4-50: Defining the content of a column with a Toggle view

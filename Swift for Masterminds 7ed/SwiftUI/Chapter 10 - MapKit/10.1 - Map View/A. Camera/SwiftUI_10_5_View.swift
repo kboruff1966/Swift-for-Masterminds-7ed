@@ -6,7 +6,7 @@
 //
 
 import MapKit
-import MyLibrary
+import Maps
 import SwiftUI
 
 // Listing 10-5: Zooming in on a region of the map

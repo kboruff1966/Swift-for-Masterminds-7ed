@@ -1,6 +1,6 @@
 //
 //  MapData.swift
-//  MyLibrary
+//  Maps
 //
 //  Created by Keith Boruff on 12/1/26.
 //

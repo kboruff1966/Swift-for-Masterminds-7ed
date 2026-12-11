@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import ConsumableItems
 import MyLibrary
 
 /// Listing 4-44: Creating a table with multiple columns

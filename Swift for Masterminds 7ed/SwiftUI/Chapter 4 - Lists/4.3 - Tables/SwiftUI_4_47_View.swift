@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import ConsumableItems
 import MyLibrary
 
 /// Listing 4-47: Sorting only the calories
