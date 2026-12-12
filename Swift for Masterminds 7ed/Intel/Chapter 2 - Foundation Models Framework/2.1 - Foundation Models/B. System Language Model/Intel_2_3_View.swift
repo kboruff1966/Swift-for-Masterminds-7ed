@@ -1,5 +1,5 @@
 //
-//  SwiftIntel_2_3_View.swift
+//  Intel_2_3_View.swift
 //  Swift for Masterminds 7ed
 //
 //  Created by Keith Boruff on 12/5/26.
@@ -10,7 +10,7 @@ import MyLibrary
 import SwiftUI
 
 // Listing 2-3: Creating a chat box
-struct SwiftIntel_2_3_View: View {
+struct Intel_2_3_View: View {
 
     @State private var appData = LanguageModelData()
     @State private var position = ScrollPosition(idType: String.self)
@@ -73,5 +73,5 @@ struct SwiftIntel_2_3_View: View {
 }
 
 #Preview {
-    SwiftIntel_2_3_View()
+    Intel_2_3_View()
 }

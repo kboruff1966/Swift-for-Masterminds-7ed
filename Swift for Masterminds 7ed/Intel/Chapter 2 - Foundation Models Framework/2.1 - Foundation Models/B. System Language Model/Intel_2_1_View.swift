@@ -1,5 +1,5 @@
 //
-//  SwiftIntel_2_1_View.swift
+//  Intel_2_1_View.swift
 //  Swift for Masterminds 7ed
 //
 //  Created by Keith Boruff on 12/5/26.
@@ -9,7 +9,7 @@ import FoundationModels
 import SwiftUI
 
 // Listing 2-1: Prompting the model
-struct SwiftIntel_2_1_View: View {
+struct Intel_2_1_View: View {
 
     @State private var session = LanguageModelSession()
     @State private var response = ""
@@ -45,5 +45,5 @@ struct SwiftIntel_2_1_View: View {
 }
 
 #Preview {
-    SwiftIntel_2_1_View()
+    Intel_2_1_View()
 }

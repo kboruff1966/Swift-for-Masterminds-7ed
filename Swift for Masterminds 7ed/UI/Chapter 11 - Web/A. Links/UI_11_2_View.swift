@@ -11,12 +11,15 @@ import SwiftUI
 struct UI_11_2_View: View {
 
     @Environment(\.openURL) var openURL
-    @State private var searchURL = "https://www.formasterminds.com"
+    let searchURL = "https://www.formasterminds.com"
 
     var body: some View {
         VStack {
+
             Button("Open Web") {
-                if let url = URL(string: searchURL) { openURL(url) }
+                if let url = URL(string: searchURL) {
+                    openURL(url)
+                }
             }
             .buttonStyle(.borderedProminent)
 

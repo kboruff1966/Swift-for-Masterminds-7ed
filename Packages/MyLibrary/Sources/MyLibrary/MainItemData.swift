@@ -7,17 +7,19 @@
 
 import SwiftUI
 
-struct MainItems: Identifiable {
+public struct MainItems: Identifiable {
 
-    let id = UUID()
+    public let id = UUID()
 
-    var name: String
-    var options: [MainItems]?
+    public var name: String
+    public var options: [MainItems]?
 }
 
-@Observable class MainItemData {
+@MainActor
+@Observable
+public class MainItemData {
 
-    var items: [MainItems] = [
+    public var items: [MainItems] = [
         MainItems(
             name: "Food",
             options: [
@@ -47,7 +49,7 @@ struct MainItems: Identifiable {
         ),
     ]
 
-    static let shared: MainItemData = MainItemData()
+    public static let shared: MainItemData = MainItemData()
 
     private init() {
 

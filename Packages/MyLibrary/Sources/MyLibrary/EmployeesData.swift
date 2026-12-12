@@ -7,20 +7,22 @@
 
 import SwiftUI
 
-struct Employee: Identifiable {
+public struct Employee: Identifiable {
 
-    let id = UUID()
+    public let id = UUID()
 
-    var name: String
-    var position: String
-    var subordinates: [Employee]
+    public var name: String
+    public var position: String
+    public var subordinates: [Employee]
     
 }
 
-@Observable class EmployeesData {
+@MainActor
+@Observable
+public class EmployeesData {
 
-    var listOfEmployees: [Employee] = []
-    static let shared: EmployeesData = EmployeesData()
+    public var listOfEmployees: [Employee] = []
+    public static let shared: EmployeesData = EmployeesData()
 
     private init() {
 

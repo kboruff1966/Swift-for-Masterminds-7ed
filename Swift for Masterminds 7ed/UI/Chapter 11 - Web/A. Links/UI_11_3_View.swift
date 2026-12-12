@@ -26,11 +26,13 @@ struct UI_11_3_View: View {
                     
                     let search = searchURL.trimmingCharacters(in: .whitespaces)
 
-                    if !search.isEmpty {
-                        var components = URLComponents(string: search)
+                    guard !search.isEmpty,
+                          var components = URLComponents(string: search) else { return }
 
-                        components?.scheme = "https"
-                        if let newURL = components?.url { openURL(newURL) }
+                    components.scheme = "https"
+
+                    if let newURL = components.url {
+                        openURL(newURL)
                     }
 
                 }

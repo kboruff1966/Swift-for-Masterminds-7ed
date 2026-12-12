@@ -10,11 +10,12 @@ import SwiftUI
 // Listing 11-1: Opening a website
 struct UI_11_1_View: View {
 
-    @State private var searchURL = "https://www.formasterminds.com"
+    let url = URL(string: "https://www.formasterminds.com")!
 
     var body: some View {
         VStack {
-            Link("Open Web", destination: URL(string: searchURL)!)
+            
+            Link("Open Web", destination: url)
                 .buttonStyle(.borderedProminent)
 
             Spacer()

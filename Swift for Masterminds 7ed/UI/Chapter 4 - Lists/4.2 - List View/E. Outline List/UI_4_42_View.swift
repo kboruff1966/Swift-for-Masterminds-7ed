@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import MyLibrary
 
 /// Listing 4-42: Implementing an OutlineGroup view
 struct UI_4_42_View: View {
