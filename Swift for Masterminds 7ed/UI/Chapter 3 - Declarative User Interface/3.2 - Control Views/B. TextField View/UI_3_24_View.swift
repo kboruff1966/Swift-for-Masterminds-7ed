@@ -14,11 +14,11 @@ enum FocusName: Hashable {
 
 struct UI_3_24_View: View {
 
-    @FocusState var focusName: FocusName?
+    @FocusState private var focusName: FocusName?
 
-    @State private var title: String = "Default Name"
-    @State private var nameInput: String = ""
-    @State private var surnameInput: String = ""
+    @State private var title = "Default Name"
+    @State private var nameInput = ""
+    @State private var surnameInput = ""
 
     var body: some View {
         VStack(spacing: 10) {
