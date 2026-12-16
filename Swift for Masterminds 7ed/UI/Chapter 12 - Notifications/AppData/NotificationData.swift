@@ -1,20 +1,19 @@
 //
-//  File.swift
-//  MyLibrary
+//  NotificationData.swift
+//  Swift for Masterminds 7ed
 //
 //  Created by Keith Boruff on 12/12/26.
 //
 
 import SwiftUI
 
-@MainActor
 @Observable
-public class NotificationData {
+class NotificationData {
 
-    public var total: Int = 0
-    @ObservationIgnored public var titles: [String] = []
+    var total: Int = 0
+    @ObservationIgnored var titles: [String] = []
 
-    public static let shared = NotificationData()
+    static let shared = NotificationData()
 
     private init() {
         //        Task {
@@ -32,7 +31,7 @@ public class NotificationData {
         }
     }
 
-    public func readNotifications() async {
+    func readNotifications() async {
 
         let center = NotificationCenter.default
         let name = Notification.Name("Update Data")
