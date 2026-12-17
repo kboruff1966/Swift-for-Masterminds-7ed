@@ -19,7 +19,7 @@ struct PL_2_47: View {
     PL_2_47()
 }
 
-/// Listing 2-47: Checking multiple conditions with Optional Binding
+// Listing 2-47: Checking multiple conditions with Optional Binding
 #Playground {
 
     var count = 0

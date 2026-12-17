@@ -1,5 +1,5 @@
 //
-//  Listing_4_5_View.swift
+//  Listing_4_4_View.swift
 //  Swift for Masterminds 7ed
 //
 //  Created by Keith Boruff on 9/24/26.
@@ -8,17 +8,17 @@
 import Playgrounds
 import SwiftUI
 
-struct PL_4_5_View: View {
+struct PL_4_4_View: View {
     var body: some View {
         Text( /*@START_MENU_TOKEN@*/"Hello, World!" /*@END_MENU_TOKEN@*/)
     }
 }
 
 #Preview {
-    PL_4_5_View()
+    PL_4_4_View()
 }
 
-/// Listing 4-5: Accessing optional properties
+// Listing 4-4: Structures inside structures
 #Playground {
 
     struct Price {
@@ -27,12 +27,12 @@ struct PL_4_5_View: View {
     }
 
     struct Item {
-        var name: String = "Not defined"
-        var price: Price?
+        var name = "Not defined"
+        var price = Price()
     }
 
     var purchase = Item()
     purchase.name = "Lamps"
-    purchase.price?.USD = 10.50  // nil
+    purchase.price.USD = 10.50
 
 }

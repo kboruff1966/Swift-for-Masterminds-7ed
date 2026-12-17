@@ -18,7 +18,7 @@ struct PL_4_6_View: View {
     PL_4_6_View()
 }
 
-/// Listing 4-6: Creating key paths
+// Listing 4-6: Creating key paths
 #Playground {
 
     struct Item {
@@ -26,8 +26,8 @@ struct PL_4_6_View: View {
         let price: Double
     }
 
-    var purchase: Item = Item(name: "Lamps", price: 27.50)
+    let purchase = Item(name: "Lamps", price: 27.50)
     let keyPrice = \Item.price
     
-    print("Purchase price: \(purchase[keyPath: keyPrice])")
+    print("Purchase price: $ \(purchase[keyPath: keyPrice])")
 }

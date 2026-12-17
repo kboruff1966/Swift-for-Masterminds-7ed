@@ -1,5 +1,5 @@
 //
-//  Listing_4_8_View.swift
+//  Listing_4_2_View.swift
 //  Swift for Masterminds 7ed
 //
 //  Created by Keith Boruff on 9/24/26.
@@ -8,32 +8,23 @@
 import Playgrounds
 import SwiftUI
 
-struct PL_4_8_View: View {
+struct PL_4_2_View: View {
     var body: some View {
         Text( /*@START_MENU_TOKEN@*/"Hello, World!" /*@END_MENU_TOKEN@*/)
     }
 }
 
 #Preview {
-    PL_4_8_View()
+    PL_4_2_View()
 }
 
-/// Listing 4-8: Defining methods
+// Listing 4-2: Declaring a variable of type Item
 #Playground {
 
     struct Item {
-        
         var name = "Not defined"
         var price = 0.0
-
-        func total(quantity: Double) -> Double {
-            return quantity * price
-        }
     }
 
     var purchase = Item()
-    purchase.name = "Lamp"
-    purchase.price = 10.50
-    
-    print("Total: \(purchase.total(quantity: 2))")
 }

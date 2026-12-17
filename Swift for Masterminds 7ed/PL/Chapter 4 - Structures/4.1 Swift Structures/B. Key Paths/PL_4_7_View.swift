@@ -18,7 +18,7 @@ struct PL_4_7_View: View {
     PL_4_7_View()
 }
 
-/// Listing 4-7: Using read and write key paths
+// Listing 4-7: Using read and write key paths
 #Playground {
 
     struct Item {
@@ -26,7 +26,7 @@ struct PL_4_7_View: View {
         var price: Double
     }
 
-    var purchase: Item = Item(name: "Lamps", price: 27.50)
+    var purchase = Item(name: "Lamps", price: 27.50)
     let keyPrice = \Item.price
 
     purchase[keyPath: keyPrice] = 30.00

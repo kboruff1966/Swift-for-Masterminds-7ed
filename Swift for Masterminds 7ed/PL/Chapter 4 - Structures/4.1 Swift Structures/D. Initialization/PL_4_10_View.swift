@@ -18,6 +18,7 @@ struct PL_4_10_View: View {
     PL_4_10_View()
 }
 
+// Listing 4-10: Initializing properties
 #Playground {
 
     struct Item {

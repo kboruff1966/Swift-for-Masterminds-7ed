@@ -18,7 +18,7 @@ struct PL_4_19_View: View {
     PL_4_19_View()
 }
 
-/// Listing 4-19: Adding observers to a store property
+// Listing 4-19: Adding observers to a store property
 #Playground {
     struct Price {
 

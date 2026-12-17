@@ -18,7 +18,7 @@ struct PL_4_9_View: View {
     PL_4_9_View()
 }
 
-/// Listing 4-9: Assigning new values to properties from the methods in the structure
+// Listing 4-9: Assigning new values to properties from the methods in the structure
 #Playground {
 
     struct Item {
